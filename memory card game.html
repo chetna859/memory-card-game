@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Memory Card Game</title>
+  <link rel="stylesheet" href="memory card game.css"/>
+</head>
+<body>
+  <div class="game-container">
+    <h1>Memory Card Game</h1>
+    <div class="info">
+      <span id="moves">Moves: 0</span>
+      <span id="timer">Time: 00:00</span>
+      <button id="restart">🔁 Restart</button>
+    </div>
+    <div class="game-board" id="game-board"></div>
+  </div>
+
+  <audio id="flip-sound" src="flip.mp3"></audio>
+  <audio id="match-sound" src="match1.mp3"></audio>
+  <audio id="win-sound" src="victory.mp3"></audio>
+
+  <script src="memory card game.js"></script>
+</body>
+</html>
